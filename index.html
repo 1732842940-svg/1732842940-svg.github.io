@@ -1,17 +1,17 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>薛钰恒 · 游戏策划作品集</title><meta name="description" content="薛钰恒的游戏策划作品集。展示玩法与系统设计、实机演示和原型测试复盘。"><link rel="stylesheet" href="style.css"></head>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>薛钰恒 · 游戏策划作品集</title><meta name="description" content="薛钰恒的游戏策划作品集。展示《地府打工人》：核实来客身份、翻查生前案卷，在催办声里按证据裁决。"><link rel="stylesheet" href="style.css"></head>
 <body id="top"><header><nav><a class="brand" href="#top"><b>薛</b>薛钰恒 <span>游戏策划作品集</span></a><a href="#play">实机演示</a><a href="#focus">设计案例</a><a href="#test">测试复盘</a></nav></header>
 <main><section class="hero"><div class="art"></div><div class="wrap"><div class="intro"><div class="eyebrow">作品 01　 /　 GODOT 4　 /　 个人项目 · 开发中</div><h1>地府打工人</h1>
-<p>你在地府一号窗口上班。<br>再查一份底档，下一位还来得及吗？</p>
-<p class="sub">文字推理 × 时间管理 × Roguelike 构筑<br>当班查身份、判去处，下班准备下一班的工具。<br>案子判对还不算完，你得留够时间，办完队伍里剩下的卷。</p>
+<p>梁主管催你盖章。<br>可这本账，你还没翻完。</p>
+<p class="sub">文字推理 × 时间管理 × Roguelike 构筑<br>你是地府窗口的判官：先核对身份，再翻查来客生前的记录，决定送往天堂还是地狱。<br>离下班越来越近。你是照主管的意思办，还是查清楚再盖章？</p>
 <a class="cta" href="#play" id="watch"><i></i>观看原型实机</a><a class="more" href="#identify">试办一卷</a></div></div></section>
 <!-- 当前设计选例：按可玩版本替换本节，历史实录与数据保留原版本标注。 -->
-<section class="about wrap" id="focus"><div><div class="eyebrow">设计选例　/　01</div><h2>七班之内，<br>改掉一张错单</h2></div><div>
-<p><b>昨天，你放走了一个冒名者。今天，真正的陆照微拿着号纸回来了。</b></p>
-<p>窗口说他已经办过了。你知道错在哪，却没资格签更正单。想把名字还给他，你得在七班内争取转正。</p>
-<p>假如今天只剩半小时，你怀疑有人共用一张票，你是立刻花时间调档，还是先把这卷放一放，等另一位来客出现？我想让玩家惦记着一周后的更正单，也不得不掂量眼前这半小时。</p>
+<section class="about wrap" id="focus"><div><div class="eyebrow">设计选例　/　01</div><h2>验明正身，<br>不等于判完案</h2></div><div>
+<p><b>两位来客拿的是同一张票。就算查明哪份记录该归谁，你也只解决了「谁做的」，还没回答「该怎么判」。</b></p>
+<p>一件小过未必够判去地狱，几桩过失加在一起却可能够；查实一件重大恶行，也可能直接改变判决。玩家得把证据归到对的人，再决定那些行为该算多重。</p>
+<p>每多查一种材料，队伍就要多等一会儿。我想让玩家权衡的是这一步：材料读到这里，已经够下判断了吗？</p>
 <p><a href="#case"><b>看一班的时间怎么分 →</b></a></p></div></section>
-<section class="about wrap" aria-labelledby="shop-title"><div><div class="eyebrow">设计选例　/　02</div><h2 id="shop-title">花冥币买的，<br>是下一班的时间</h2></div><div><p>工牌商店补货后，可以免费翻牌。知道道具是什么，再决定要不要花冥币买；买来的道具会进「行囊」，在窗口办案时使用。</p><p>拿现在的「加急调档码」举例：普通底档要 25 分钟，它最多帮你抵掉 20 分钟。要是这卷非查不可，用掉它只花 5 分钟；如果靠手上的材料就能判断，不妨把它留给下一卷。买到的是查证时间，不是正确答案。</p><p><b>我的职责</b>　设计裁决规则、案情生成、每周构筑与引导流程，使用 Godot 4 和 GDScript 验证可玩原型。代码实现和部分美术由 AI 辅助。</p></div></section>
+<section class="about wrap" aria-labelledby="shop-title"><div><div class="eyebrow">设计选例　/　02</div><h2 id="shop-title">花冥币买的，<br>是下一班的时间</h2></div><div><p>查证花的是当班时间，提前准备花的是冥币。工牌商店补货后，可以免费翻牌。知道道具是什么，再决定要不要花冥币买；买来的道具会进「行囊」，在窗口办案时使用。</p><p>拿现在的「加急调档码」举例：普通底档要 25 分钟，它最多帮你抵掉 20 分钟。要是这卷非查不可，用掉它只花 5 分钟；如果靠手上的材料就能判断，不妨把它留给下一卷。买到的是查证时间，不是正确答案。</p><p><b>我的职责</b>　设计裁决规则、案情生成、每周构筑与引导流程，使用 Godot 4 和 GDScript 验证可玩原型。代码实现和部分美术由 AI 辅助。</p></div></section>
 <!-- 早期原型档案开始：以下实机、交互和数据为同一阶段的设计证据。 -->
 <section id="play"><div class="wrap media"><div><div class="eyebrow">早期原型　/　GODOT 实录</div><h2>从开窗到下班</h2><p>以下实录、互动示例和测试数据记录的是早期原型，具体规则与数值以当时版本为准。</p><div class="tabs"><button data-film="shift" aria-pressed="true">开窗办案 <small>01:27</small></button><button data-film="street" aria-pressed="false">下班逛街 <small>00:45</small></button></div><p id="caption">从梁主管训话到前三位来客。想直接看判案，可以跳到周姐带教。</p><button id="seek">从 00:44 开始看</button></div><video controls playsinline preload="none" poster="window.png" src="shift.mp4" aria-label="开窗办案实机"></video></div></section>
 <section class="wrap block" id="case"><div class="eyebrow">核心循环　/　时间与风险</div><h2>每次查证，都在花下一位的时间</h2><p>如果每一卷都能查到底，玩家就只是在按顺序翻页。我给查证标上时间成本，让玩家按疑点选证据。</p><p>首班共 240 分钟，接待六名来客。在标准路线下，叫号和盖章各用 5 分钟，翻两本簿共用 20 分钟，调一份普通底档用 25 分钟。假设六卷都走这套流程，基础耗时就是 330 分钟，还没算魂籍核验。</p>
