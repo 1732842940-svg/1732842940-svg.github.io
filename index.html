@@ -1,18 +1,35 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>薛钰恒 · 游戏策划作品集</title><meta name="description" content="薛钰恒的游戏策划作品集。展示《地府打工人》：核实来客身份、翻查生前案卷，在催办声里按证据裁决。"><link rel="stylesheet" href="style.css"></head>
-<body id="top"><header><nav><a class="brand" href="#top"><b>薛</b>薛钰恒 <span>游戏策划作品集</span></a><a href="#play">实机演示</a><a href="#focus">设计案例</a><a href="#test">测试复盘</a></nav></header>
-<main><section class="hero"><div class="art"></div><div class="wrap"><div class="intro"><div class="eyebrow">作品 01　 /　 GODOT 4　 /　 个人项目 · 开发中</div><h1>地府打工人</h1>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>薛钰恒 · 游戏策划作品集</title><meta name="description" content="薛钰恒的游戏策划作品集。展示《地府打工人》：核实来客身份、翻查生前案卷，在催办声里按证据裁决。"><link rel="stylesheet" href="style.css"><style>.project-hero .intro{max-width:40rem}.project-lead{max-width:27rem}.project-nav{display:flex;flex-wrap:wrap;gap:.7rem 1.5rem;margin-top:1.5rem}.project-nav .cta{margin:0}.project-nav .more{align-self:center}.project-strip{color:#f7e8cf;background:#123b33;border-block:1px solid #cf9e64}.project-strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;padding:1rem 0}.project-strip span{display:block;color:#f5cf95;font-size:.8rem}.project-strip b{font-weight:500}.project-block{padding:clamp(3rem,7vw,6rem) 0}.project-block h2{font-size:clamp(2rem,5vw,3.3rem);max-width:22ch}.project-block>p{max-width:45rem}.project-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:2rem}.project-card{background:#f3e9d3;border-top:3px solid #a9422e;padding:1.05rem 1.15rem}.project-card p,.project-docket p{margin-bottom:0}.project-card h3,.project-docket h3{margin:.4rem 0 .65rem}.project-box{background:#efe4cc;border-block:1px solid #d6c39b}.project-docket{padding:clamp(1rem,4vw,2.3rem);background:#fcf6e6;border:1px solid #b6a275;border-left:5px solid #9b3b28;margin:2rem 0}.project-choice{display:grid;grid-template-columns:1fr 1fr;gap:14px}.project-choice details{background:#fff9eb;border:1px solid #cbb485;padding:1rem}.project-choice summary{font-weight:700;cursor:pointer}.project-choice summary::marker{color:#9b3b28}.project-split{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:2rem}.project-split article{border:1px solid #dbcaa6;background:#fffaf0;padding:clamp(1rem,4vw,2rem)}.project-archive{background:#0a221e;color:#f8edd8;padding:2.5rem 0;border-top:1px solid #d2b17b}.project-archive .eyebrow{color:#f4cb84}.project-archive h2{margin:.5rem 0}.project-archive a{display:inline-block;text-decoration:underline;text-underline-offset:4px;margin:0 1rem .65rem 0}.project-nav a:focus-visible,.project-choice summary:focus-visible{outline:3px solid #aa5c2f;outline-offset:4px}@media(max-width:970px){.project-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.project-steps,.project-choice,.project-split,.project-strip .wrap{grid-template-columns:1fr}.project-strip .wrap{gap:.55rem}.project-strip span{display:inline;margin-right:.7rem}.project-card h3{margin-bottom:.3rem}.project-hero .intro{margin-top:0}.project-hero .art{height:65vw}}</style></head>
+<body id="top"><header><nav><a class="brand" href="#top"><b>薛</b>薛钰恒 <span>游戏策划作品集</span></a><a href="#flow">玩法流程</a><a href="#focus">设计案例</a><a href="#archive">原型档案</a></nav></header>
+<main>
+<section class="hero project-hero"><div class="art"></div><div class="wrap"><div class="intro"><div class="eyebrow">游戏策划作品 01　/　个人项目 · 开发中</div><h1>地府打工人</h1>
 <p>梁主管催你盖章。<br>可这本账，你还没翻完。</p>
-<p class="sub">文字推理 × 时间管理 × Roguelike 构筑<br>你是地府窗口的判官：先核对身份，再翻查来客生前的记录，决定送往天堂还是地狱。<br>离下班越来越近。你是照主管的意思办，还是查清楚再盖章？</p>
-<a class="cta" href="#play" id="watch"><i></i>观看原型实机</a><a class="more" href="#identify">试办一卷</a></div></div></section>
-<!-- 当前设计选例：按可玩版本替换本节，历史实录与数据保留原版本标注。 -->
-<section class="about wrap" id="focus"><div><div class="eyebrow">设计选例　/　01</div><h2>验明正身，<br>不等于判完案</h2></div><div>
-<p><b>两位来客拿的是同一张票。就算查明哪份记录该归谁，你也只解决了「谁做的」，还没回答「该怎么判」。</b></p>
-<p>一件小过未必够判去地狱，几桩过失加在一起却可能够；查实一件重大恶行，也可能直接改变判决。玩家得把证据归到对的人，再决定那些行为该算多重。</p>
-<p>每多查一种材料，队伍就要多等一会儿。我想让玩家权衡的是这一步：材料读到这里，已经够下判断了吗？</p>
-<p><a href="#case"><b>看一班的时间怎么分 →</b></a></p></div></section>
-<section class="about wrap" aria-labelledby="shop-title"><div><div class="eyebrow">设计选例　/　02</div><h2 id="shop-title">花冥币买的，<br>是下一班的时间</h2></div><div><p>查证花的是当班时间，提前准备花的是冥币。工牌商店补货后，可以免费翻牌。知道道具是什么，再决定要不要花冥币买；买来的道具会进「行囊」，在窗口办案时使用。</p><p>拿现在的「加急调档码」举例：普通底档要 25 分钟，它最多帮你抵掉 20 分钟。要是这卷非查不可，用掉它只花 5 分钟；如果靠手上的材料就能判断，不妨把它留给下一卷。买到的是查证时间，不是正确答案。</p><p><b>我的职责</b>　设计裁决规则、案情生成、每周构筑与引导流程，使用 Godot 4 和 GDScript 验证可玩原型。代码实现和部分美术由 AI 辅助。</p></div></section>
-<!-- 早期原型档案开始：以下实机、交互和数据为同一阶段的设计证据。 -->
+<p class="sub project-lead">你在地府窗口当判官。先查来人是谁、做过什么，再决定送往天堂还是地狱。多查一份底档，就少一点时间留给下一位。</p>
+<div class="project-nav"><a class="cta" href="#sample">看看一卷怎么办 →</a><a class="more" href="#archive">早期原型档案</a></div></div></div></section>
+<div class="project-strip"><div class="wrap"><div><span>类型</span><b>文字推理 × 时间管理 × Roguelike 构筑</b></div><div><span>我的职责</span><b>规则、案情、成长与引导设计</b></div><div><span>开发</span><b>Godot 4 · 可玩原型</b></div></div></div>
+<section class="wrap project-block" id="flow">
+<div class="eyebrow">玩法流程</div><h2>从柜台前的一卷，到下一周的打法</h2>
+<p>判对一卷只是开始。证据怎么查、当班时间怎么花、下一班带什么，会互相影响。</p>
+<div class="project-steps">
+<article class="project-card"><div class="eyebrow">01　验身份</div><h3>票是谁的？</h3><p>号码对上不等于本人。看补领记录、核魂纹；两人争认一笔功德时，还能把票拿出来试合。</p></article>
+<article class="project-card"><div class="eyebrow">02　判去处</div><h3>卷里记了什么？</h3><p>先把记录归给对的人，再看恶行轻重。几桩小过可能累加到裁决线，查实重大恶行也可能直接改变结果。</p></article>
+<article class="project-card"><div class="eyebrow">03　过一班</div><h3>查到哪一步够用？</h3><p>翻簿和调档都占时间。手头证据够，就把时间留给下一卷；遇上疑点，也可以暂存，等后面的来客补上证据。</p></article>
+<article class="project-card"><div class="eyebrow">04　备下一班</div><h3>明天带什么？</h3><p>看巡查要求，选装备和公物；工牌商店免费翻牌，要不要花冥币买额外工具则由你决定。</p></article>
+</div></section>
+<section class="project-box" id="sample"><div class="wrap project-block">
+<div class="eyebrow">一卷示意　/　不涉及剧情</div><h2>两人都来认，手上只有半张票</h2>
+<p>柜台前的人说功德是他的，但只有甲联，还缺用来比对的票底。你可以现在查，也可以先把这卷放一放。</p>
+<div class="project-docket"><h3>核对功德归属</h3><p>点开两种办案方式，看你换来了什么。</p></div>
+<div class="project-choice"><details><summary>先暂存，等乙联出现</summary><p>先叫下一位。等乙联带来票底再一起比对，不用预先付调档时间。拿到材料后，可以旋转、试合，看看甲联能不能拼满票底。</p></details>
+<details><summary>现在调票底</summary><p>先付调档时间，就能拿甲联和票底核对，不用等另一位。代价是这班剩给其他案子的时间变少了。</p></details></div>
+<p><b>合票只证明功德该算给谁，不代替对生前行为的裁决。</b> 上面是按实际规则写的网页示意，不是游戏里的剧情案。</p>
+</div></section>
+<section class="wrap project-block" id="focus"><div class="eyebrow">设计与验证</div><h2>同样能判对，为什么要换打法？</h2>
+<div class="project-split">
+<article><div class="eyebrow">用奖励改变办案习惯</div><h3>鼓励快办，不鼓励瞎猜</h3><p>「连号红章」要求连续两卷不提前调档且判对，才返还 12 分钟。不是让玩家少看一份材料，而是让他发现：有时合票或对账已经足够给出证据。真需要调档时，也可以用工牌商店买到的道具减轻时间成本。</p></article>
+<article><div class="eyebrow">验证方法</div><h3>同样的开局，比较不同配装</h3><p>用同样 32 个开局跑脚本：固定用案牍配装，24 个通过第三周；根据巡查调整配装，31 个通过。它说明这两种策略在这批开局里确实有差别，但这不是玩家通关率。</p></article>
+</div><p><b>我的工作：</b>设计裁决规则、案情生成、每周构筑与引导流程，用 Godot 4 / GDScript 验证；代码实现和部分美术由 AI 辅助。</p></section>
+<div class="project-archive" id="archive"><div class="wrap"><div class="eyebrow">项目档案　/　早期原型</div><h2>旧版实机与测试记录</h2><p>以下是项目早期的玩法证据，保留原录制、交互和测试口径，不代表当前版本的全部内容。</p><a href="#play" id="watch">看早期实机</a><a href="#identify">试办旧版补领卷</a><a href="#test">看早期脚本测试</a></div></div>
 <section id="play"><div class="wrap media"><div><div class="eyebrow">早期原型　/　GODOT 实录</div><h2>从开窗到下班</h2><p>以下实录、互动示例和测试数据记录的是早期原型，具体规则与数值以当时版本为准。</p><div class="tabs"><button data-film="shift" aria-pressed="true">开窗办案 <small>01:27</small></button><button data-film="street" aria-pressed="false">下班逛街 <small>00:45</small></button></div><p id="caption">从梁主管训话到前三位来客。想直接看判案，可以跳到周姐带教。</p><button id="seek">从 00:44 开始看</button></div><video controls playsinline preload="none" poster="window.png" src="shift.mp4" aria-label="开窗办案实机"></video></div></section>
 <section class="wrap block" id="case"><div class="eyebrow">核心循环　/　时间与风险</div><h2>每次查证，都在花下一位的时间</h2><p>如果每一卷都能查到底，玩家就只是在按顺序翻页。我给查证标上时间成本，让玩家按疑点选证据。</p><p>首班共 240 分钟，接待六名来客。在标准路线下，叫号和盖章各用 5 分钟，翻两本簿共用 20 分钟，调一份普通底档用 25 分钟。假设六卷都走这套流程，基础耗时就是 330 分钟，还没算魂籍核验。</p>
 <div class="loop"><article><h3>当班 · 分配时间</h3>先读案情，发现补牌、迁址或旧卷记录，再选相应证据。如果眼前的两份申请共用一张票，也可暂存第一卷，等另一人出现。</article><article><h3>下班 · 规划路线</h3>根据次日巡查，选装备、接委办。去宿舍备卷能免费翻开明天的第一本簿，选择热敷则能缩短盖章时间。每晚只能选一项培养。</article><article><h3>周末 · 检验构筑</h3>第七班第三卷是会审，必须读完两簿、查档、附有效证据并判对。落选后从当前职级重开，收回旧装备，重新抽取公物和来客。</article></div></section><section class="wrap block" id="identify"><div class="eyebrow">寻找伪人　/　网页互动示例</div><h2>换过牌，就一定是冒名者吗？</h2><p>在一号窗口，先核实身份，再按罪业盖章。有人借了真牌，号码分毫不差，魂纹却对不上。反过来，丢过牌的本人也可能换了号，补领联能替他作证。</p><p>带教时我让两个换过牌的来客连续出现。两人的说辞相似，正确操作却不同。下面的网页示例只保留补领核验这一步。</p>
