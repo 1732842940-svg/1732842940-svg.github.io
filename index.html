@@ -1,20 +1,14 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>薛钰恒 · 游戏策划作品集</title><meta name="description" content="薛钰恒的游戏策划作品集。展示玩法与系统设计、实机演示和原型测试复盘。"><link rel="stylesheet" href="style.css"></head>
-<body id="top"><header><nav><a class="brand" href="#top"><b>薛</b>薛钰恒 <span>游戏策划作品集</span></a><a href="#play">实机演示</a><a href="#focus">设计案例</a><a href="#test">测试复盘</a></nav></header>
-<main><section class="hero"><div class="art"></div><div class="wrap"><div class="intro"><div class="eyebrow">作品 01　 /　 GODOT 4　 /　 个人项目 · 开发中</div><h1>地府打工人</h1>
-<p>你在地府一号窗口上班。<br>再查一份底档，下一位还来得及吗？</p>
-<p class="sub">文字推理 × 时间管理 × Roguelike 构筑<br>白天核验身份、裁决罪业，下班后为明天的巡查做准备。</p>
-<a class="cta" href="#play" id="watch"><i></i>观看原型实机</a><a class="more" href="#identify">试办一卷</a></div></div></section>
-<!-- 当前设计选例：按可玩版本替换本节，历史实录与数据保留原版本标注。 -->
-<section class="about wrap" id="focus"><div><div class="eyebrow">设计选例　/　首周</div><h2>七班之内，<br>改掉一张错单</h2></div><div>
-<p><b>昨天，你放走了一个冒名者。今天，真正的陆照微拿着号纸回来了。</b></p>
-<p>窗口说他已经办过了。你知道错在哪，却没资格签更正单。想把名字还给他，你得在七班内争取转正。</p>
-<p>假如今天只剩半小时，你怀疑有人共用一张票，你是立刻花时间调档，还是先把这卷放一放，等另一位来客出现？我想让玩家惦记着一周后的更正单，也不得不掂量眼前这半小时。</p>
-<p><a href="#case"><b>看一班的时间怎么分 →</b></a></p><p><b>我的职责</b>　设计裁决规则、案情生成、每周构筑与引导流程，使用 Godot 4 和 GDScript 验证可玩原型。代码实现和部分美术由 AI 辅助。</p></div></section>
-<!-- 早期原型档案开始：以下实机、交互和数据为同一阶段的设计证据。 -->
-<section id="play"><div class="wrap media"><div><div class="eyebrow">早期原型　/　GODOT 实录</div><h2>从开窗到下班</h2><p>以下实录、互动示例和测试数据记录的是早期原型，具体规则与数值以当时版本为准。</p><div class="tabs"><button data-film="shift" aria-pressed="true">开窗办案 <small>01:27</small></button><button data-film="street" aria-pressed="false">下班逛街 <small>00:45</small></button></div><p id="caption">从梁主管训话到前三位来客。想直接看判案，可以跳到周姐带教。</p><button id="seek">从 00:44 开始看</button></div><video controls playsinline preload="none" poster="window.png" src="shift.mp4" aria-label="开窗办案实机"></video></div></section>
-<section class="wrap block" id="case"><div class="eyebrow">核心循环　/　时间与风险</div><h2>每次查证，都在花下一位的时间</h2><p>如果每一卷都能查到底，玩家就只是在按顺序翻页。我给查证标上时间成本，让玩家按疑点选证据。</p><p>首班共 240 分钟，接待六名来客。在标准路线下，叫号和盖章各用 5 分钟，翻两本簿共用 20 分钟，调一份普通底档用 25 分钟。假设六卷都走这套流程，基础耗时就是 330 分钟，还没算魂籍核验。</p>
-<div class="loop"><article><h3>当班 · 分配时间</h3>先读案情，发现补牌、迁址或旧卷记录，再选相应证据。如果眼前的两份申请共用一张票，也可暂存第一卷，等另一人出现。</article><article><h3>下班 · 规划路线</h3>根据次日巡查，选装备、接委办。去宿舍备卷能免费翻开明天的第一本簿，选择热敷则能缩短盖章时间。每晚只能选一项培养。</article><article><h3>周末 · 检验构筑</h3>第七班第三卷是会审，必须读完两簿、查档、附有效证据并判对。落选后从当前职级重开，收回旧装备，重新抽取公物和来客。</article></div></section><section class="wrap block" id="identify"><div class="eyebrow">寻找伪人　/　网页互动示例</div><h2>换过牌，就一定是冒名者吗？</h2><p>在一号窗口，先核实身份，再按罪业盖章。有人借了真牌，号码分毫不差，魂纹却对不上。反过来，丢过牌的本人也可能换了号，补领联能替他作证。</p><p>带教时我让两个换过牌的来客连续出现。两人的说辞相似，正确操作却不同。下面的网页示例只保留补领核验这一步。</p>
+<body id="top"><header><nav><a class="brand" href="#top"><b>薛</b>薛钰恒 <span>游戏策划作品集</span></a><a href="#play">实机演示</a><a href="#case">设计案例</a><a href="#test">测试复盘</a></nav></header>
+<main><section class="hero"><div class="art"></div><div class="wrap"><div class="intro"><div class="eyebrow">作品 01　 /　 GODOT 4　 /　 个人原型</div><h1>地府打工人</h1>
+<p>昨天，你放走了一个冒名者。<br>今天，真正的陆照微拿着号纸回来了。</p>
+<p class="sub">寻找伪人 × 文字推理 × Roguelike 构筑<br>你只有七班时间争取转正，亲手改掉那张错单。</p>
+<a class="cta" href="#play" id="watch"><i></i>观看实机演示</a><a class="more" href="#identify">试办一卷</a></div></div></section>
+<section class="about wrap"><h2>寻找伪人</h2><div><p><b>号码对了，来的就一定是本人吗？</b> 有人借了真牌，尾号分毫不差。你得把窗口采集的魂纹和功德簿里的原始留样放在一起，才能识破他。反过来，丢过牌的本人也可能换了号，补领联能替他作证。</p><p>在地府一号窗口，你先判断眼前的鬼魂有没有冒用身份。发现矛盾，附上证据送复核。确认是本人，再根据生前罪业盖章，送往天堂或地狱。</p><p>每一卷都查到底，玩家就只是在按顺序翻页。如果查证要占用下一位来客的时间，玩家就得权衡，多查一份底档究竟值不值？我用这个问题把文字推理、时间管理和 Roguelike 构筑串在一起。</p><p><b>我的职责</b>　设计裁决规则、案情生成、每周构筑与引导流程，使用 Godot 4 和 GDScript 验证可玩原型。代码实现和部分美术由 AI 辅助。</p></div></section>
+<section id="play"><div class="wrap media"><div><div class="eyebrow">GODOT　/　实机录制</div><h2>从一卷到一局</h2><div class="tabs"><button data-film="shift" aria-pressed="true">开窗办案 <small>01:27</small></button><button data-film="street" aria-pressed="false">下班逛街 <small>00:45</small></button></div><p id="caption">从梁主管训话到前三位来客。想直接看判案，可以跳到周姐带教。</p><button id="seek">从 00:44 开始看</button></div><video controls playsinline preload="none" poster="window.png" src="shift.mp4" aria-label="开窗办案实机"></video></div></section>
+<section class="wrap block" id="case"><div class="eyebrow">核心循环　/　时间与风险</div><h2>每次查证，都在花下一位的时间</h2><p>首班共 240 分钟，接待六名来客。在标准路线下，叫号和盖章各用 5 分钟，翻两本簿共用 20 分钟，调一份普通底档用 25 分钟。假设六卷都走这套流程，基础耗时就是 330 分钟，还没算魂籍核验。</p>
+<div class="loop"><article><h3>当班 · 分配时间</h3>先读案情，发现补牌、迁址或旧卷记录，再选相应证据。如果眼前的两份申请共用一张票，也可暂存第一卷，等另一人出现。</article><article><h3>下班 · 规划路线</h3>根据次日巡查，选装备、接委办。去宿舍备卷能免费翻开明天的第一本簿，选择热敷则能缩短盖章时间。每晚只能选一项培养。</article><article><h3>周末 · 检验构筑</h3>第七班第三卷是会审，必须读完两簿、查档、附有效证据并判对。落选后从当前职级重开，收回旧装备，重新抽取公物和来客。</article></div></section><section class="wrap block" id="identify"><div class="eyebrow">寻找伪人　/　网页互动示例</div><h2>换过牌，就一定是冒名者吗？</h2><p>带教时我让两个换过牌的来客连续出现。两人的说辞相似，正确操作却不同。下面的网页示例只保留补领核验这一步。</p>
 <div class="split"><form id="ticket"><strong>酆都市民服务中心　 /　 一号窗口</strong><h3 id="who">补领申请</h3><p>“我搬过家，前几天才补过牌。”</p><dl><dt>出示尾号</dt><dd id="idno">421</dd><dt>登记新号</dt><dd id="real">未查</dd></dl><button type="button" id="query">查登记新号　−7 分钟</button><div class="choices"><button value="yes">按本人继续</button><button value="no">附证送复核</button></div><p aria-live="polite" id="answer">先对照登记处启用的新号，再决定是否拦下。</p><button type="button" hidden id="next">叫下一位</button></form>
 <div><a href="proof.png" target="_blank"><img src="proof.png" loading="lazy" alt="周姐用箭头指向附证按钮，号码并排显示"></a><h3>从指给你看，到让你自己判</h3><p>第一位由周姐带着查，下一位收起提示。相同的说辞可能对应不同结果，玩家要学会对照记录。核验通过后，再按底档裁决。认证罪业达到 50 分或有重大恶行，送地狱，其余送天堂。</p><p>我给两类误判分别定价。没有免罚时，漏放冒名者罚 8 冥币、压力加 24。误拦本人罚 5 冥币、压力加 18。两边都有代价，玩家不能靠全部送复核规避风险。</p></div></div></section>
 <section class="wrap block"><div class="eyebrow">系统设计　/　一周一局</div><h2>怎样让玩家想接着上班？</h2>
@@ -25,6 +19,6 @@
 <section class="wrap block"><div class="eyebrow">数值设计　/　巡查结算示例</div><h2>判对五卷，为什么还差一分？</h2><p>以第四班可能抽到的「核籍＋双簿」为例。巡查同时要求判对至少 5 卷、累计至少 6 分。每卷可同时满足两种要求，错判的卷不计分。下方固定五卷的判定，只改变装备搭配。</p>
 <div class="score"><div><h3>本班记录</h3><p>两卷既附了有效证据，也读完两簿。另一卷只有有效证据。剩下两卷虽判对，但都不符合这两项要求。</p><label><input type="checkbox" id="gear"> 装上两件核验系装备</label><p>同系装备凑满两件，这一项首次得分额外加 1 分，每班只加一次。</p></div><div aria-live="polite"><b>判对 5 / 5 卷</b><p id="sum">核籍 3 分 ＋ 双簿 2 分</p><strong id="result">5 / 6 分　未通过</strong></div></div>
 <p>这条规则允许玩家用前一晚的准备弥补一次操作缺口。即使套装奖励够分，判对卷数不足也不能通过。</p></section>
-<section id="test"><div class="wrap block"><div class="eyebrow">早期原型　/　脚本模拟</div><h2>装备的价值，到第几周才明显？</h2><p>用同一批 128 组开局做对照。两组脚本都能按巡查切换流派，一组空装，另一组根据巡查配装。图中显示连续通过各周的开局数。</p><div class="legend">空装换派　　<span>按巡查配装</span></div><div id="bars"></div>
+<section id="test"><div class="wrap block"><div class="eyebrow">设计验证　/　脚本模拟</div><h2>装备的价值，到第几周才明显？</h2><p>用同一批 128 组开局做对照。两组脚本都能按巡查切换流派，一组空装，另一组根据巡查配装。图中显示连续通过各周的开局数。</p><div class="legend">空装换派　　<span>按巡查配装</span></div><div id="bars"></div>
 <p><b>观察</b>　首周两组全部通过，第三周分别有 50 组和 115 组完成晋升。按巡查配装的脚本多通过 65 组。这个差距说明后期配装值得重点验证。</p><p><b>验证边界</b>　脚本能稳定读取公开线索，但无法判断玩家是否理解装备说明。下一轮真人试玩会记录玩家第一次查看巡查预告的时机、是否主动换装，以及落选后能否说出自己差在哪一项。</p><small>数据来自项目测试记录 matched-128.log，仅代表脚本策略表现，不代表真人通关率。</small></div></section></main>
 <footer class="wrap">薛钰恒　 /　游戏策划作品集<a href="#top">返回顶部</a></footer><script src="app.js"></script></body></html>
